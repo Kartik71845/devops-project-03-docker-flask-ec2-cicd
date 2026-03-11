@@ -1,7 +1,5 @@
 🚀 DevOps Project 03 – Dockerized Flask App CI/CD to EC2 (GitHub Actions + Docker Hub)
 
-![alt text](5885.gif)
-
 This project demonstrates a complete CI/CD pipeline for deploying a Dockerized Flask application to an AWS EC2 instance using GitHub Actions, Docker Hub, and SSH-based automated deployment.
 
 This is a real DevOps workflow covering containerization, registry push, remote deployment, and automated updates.
